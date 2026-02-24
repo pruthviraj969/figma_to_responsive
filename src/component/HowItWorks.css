@@ -1,0 +1,138 @@
+.how-section {
+  padding: 80px 20px;
+  background: linear-gradient(180deg, #f8fafc, #eef2ff);
+  text-align: center;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.how-section h2 {
+  font-size: 32px;
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.subtitle {
+  margin-top: 10px;
+  margin-bottom: 50px;
+  color: #475569;
+  font-size: 16px;
+}
+
+/* Steps Layout */
+.steps {
+  display: flex;
+  justify-content: space-between;
+  gap: 25px;
+  flex-wrap: wrap;
+  margin-bottom: 40px;
+}
+
+/* Card */
+.step-card {
+  flex: 1;
+  min-width: 250px;
+  max-width: 270px;
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 25px;
+  text-align: left;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.05);
+  position: relative;
+  transition: 0.3s ease;
+}
+
+.step-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Big Step Number */
+.step-number {
+  font-size: 48px;
+  font-weight: 700;
+  color: #0ea5e9;
+  margin-bottom: 15px;
+  opacity: 0.8;
+}
+
+.step-card h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+  color: #1e293b;
+}
+
+.step-card p {
+  font-size: 14px;
+  color: #64748b;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+
+/* Mock Image */
+.mock-image {
+  background: #f1f5f9;
+  height: 110px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #94a3b8;
+  font-size: 14px;
+}
+
+/* CTA */
+.cta-btn {
+  background: #84cc16;
+  color: #111;
+  padding: 14px 28px;
+  border: none;
+  border-radius: 12px;
+  font-weight: 600;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.cta-btn:hover {
+  background: #65a30d;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .steps {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .steps {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .step-card {
+    max-width: 100%;
+  }
+}
+
+.mock-image {
+  margin-top: 20px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.mock-image img {
+  width: 100%;
+  max-width: 260px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+}
+
+.step-card:hover .mock-image img {
+  transform: translateY(-5px);
+}

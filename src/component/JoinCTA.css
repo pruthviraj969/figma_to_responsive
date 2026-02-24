@@ -1,0 +1,67 @@
+.join-wrapper {
+  padding: 70px 20px 60px;
+  background: #eef2f7;
+  text-align: center;
+}
+
+.container {
+  max-width: 1300px;
+  margin: auto;
+}
+
+/* Top Title */
+.section-title {
+  font-size: 26px;
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 25px;
+}
+
+/* Banner */
+.banner {
+  border-radius: 18px;
+  overflow: hidden;
+  width: 100%;
+}
+
+.banner img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 18px;
+}
+
+/* CTA Button */
+.cta-container {
+  margin-top: 35px;
+}
+
+.cta-btn {
+  background: #84cc16;
+  border: none;
+  padding: 14px 30px;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  transition: 0.3s ease;
+}
+
+.cta-btn:hover {
+  background: #65a30d;
+  transform: translateY(-2px);
+}
+
+.arrow {
+  font-size: 18px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .section-title {
+    font-size: 20px;
+  }
+}

@@ -1,0 +1,152 @@
+.comparison {
+  padding: 80px 20px;
+  background: #f9fbfd;
+  text-align: center;
+}
+
+/* Top Feature Bar */
+.feature-bar {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+  font-size: 14px;
+  margin-bottom: 40px;
+  color: #333;
+}
+
+/* Heading */
+.comparison h2 {
+  font-size: 28px;
+  margin-bottom: 50px;
+  color: #1e293b;
+  font-weight: 700;
+}
+
+/* Cards Layout */
+.cards-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  gap: 40px;
+  flex-wrap: wrap;
+  margin-bottom: 50px;
+}
+
+/* Card Base */
+.card {
+  width: 420px;
+  padding: 30px;
+  border-radius: 20px;
+  text-align: left;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+}
+
+/* Left */
+.left-card {
+  background: #fff1f2;
+  border: 1px solid #fecdd3;
+}
+
+/* Right */
+.right-card {
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+}
+
+/* Titles */
+.card-title {
+  font-size: 20px;
+  margin-bottom: 25px;
+}
+
+.red {
+  color: #dc2626;
+}
+
+.green {
+  color: #16a34a;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.badge {
+  background: #bbf7d0;
+  color: #166534;
+  padding: 5px 10px;
+  font-size: 12px;
+  border-radius: 20px;
+}
+
+/* Lists */
+.problem-list li,
+.benefit-list li {
+  margin-bottom: 25px;
+  list-style: none;
+}
+
+.problem-list p,
+.benefit-list p {
+  margin-top: 5px;
+  font-size: 14px;
+  color: #555;
+}
+
+/* Tags */
+.tag {
+  display: inline-block;
+  margin-left: 10px;
+  padding: 3px 8px;
+  font-size: 11px;
+  border-radius: 20px;
+}
+
+.red-tag {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+/* VS */
+.vs {
+  font-weight: bold;
+  font-size: 18px;
+  align-self: center;
+  color: #64748b;
+}
+
+/* CTA */
+.cta-section {
+  margin-top: 30px;
+}
+
+.cta-btn {
+  background: #84cc16;
+  padding: 14px 30px;
+  border-radius: 10px;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.save-text {
+  margin-top: 15px;
+  font-style: italic;
+  color: #334155;
+}
+
+
+.card-image {
+  width: 100%;
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.card-image img {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}

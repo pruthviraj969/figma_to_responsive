@@ -4,7 +4,7 @@
   text-align: center;
 }
 
-.container {
+.join-wrapper .container {
   max-width: 1300px;
   margin: auto;
 }
@@ -59,9 +59,144 @@
   font-size: 18px;
 }
 
-/* Responsive */
-@media (max-width: 768px) {
+/* Mobile: <= 480px */
+@media (max-width: 480px) {
+  .join-wrapper {
+    padding: 44px 12px 42px;
+  }
+
+  .section-title {
+    font-size: 18px;
+    line-height: 1.35;
+    margin-bottom: 16px;
+  }
+
+  .banner,
+  .banner img {
+    border-radius: 12px;
+  }
+
+  .cta-container {
+    margin-top: 18px;
+  }
+
+  .cta-btn {
+    width: 100%;
+    justify-content: center;
+    padding: 12px 16px;
+    font-size: 14px;
+    border-radius: 10px;
+    gap: 8px;
+  }
+
+  .arrow {
+    font-size: 15px;
+  }
+}
+
+/* Mobile: 481px - 767px */
+@media (min-width: 481px) and (max-width: 767px) {
+  .join-wrapper {
+    padding: 52px 16px 48px;
+  }
+
   .section-title {
     font-size: 20px;
+    line-height: 1.35;
+    margin-bottom: 18px;
+  }
+
+  .banner,
+  .banner img {
+    border-radius: 14px;
+  }
+
+  .cta-container {
+    margin-top: 22px;
+  }
+
+  .cta-btn {
+    width: 100%;
+    justify-content: center;
+    padding: 13px 18px;
+    font-size: 15px;
+  }
+}
+
+/* Tablet: 768px - 991px */
+@media (min-width: 768px) and (max-width: 991px) {
+  .join-wrapper {
+    padding: 60px 20px 52px;
+  }
+
+  .section-title {
+    font-size: 22px;
+    margin-bottom: 20px;
+  }
+
+  .cta-container {
+    margin-top: 26px;
+  }
+
+  .cta-btn {
+    padding: 13px 24px;
+    font-size: 15px;
+  }
+}
+
+/* Tablet Large / Small Laptop: 992px - 1199px */
+@media (min-width: 992px) and (max-width: 1199px) {
+  .join-wrapper {
+    padding: 64px 24px 54px;
+  }
+
+  .section-title {
+    font-size: 24px;
+    margin-bottom: 22px;
+  }
+
+  .cta-container {
+    margin-top: 28px;
+  }
+
+  .cta-btn {
+    padding: 14px 28px;
+    font-size: 16px;
+  }
+}
+
+/* Laptop: 1200px - 1439px */
+@media (min-width: 1200px) and (max-width: 1439px) {
+  .join-wrapper .container {
+    max-width: 1140px;
+  }
+
+  .section-title {
+    font-size: 25px;
+  }
+}
+
+/* Large Laptop and above: >= 1440px */
+@media (min-width: 1440px) {
+  .join-wrapper {
+    padding: 76px 32px 64px;
+  }
+
+  .join-wrapper .container {
+    max-width: 1300px;
+  }
+
+  .section-title {
+    font-size: 28px;
+    margin-bottom: 28px;
+  }
+
+  .cta-container {
+    margin-top: 36px;
+  }
+
+  .cta-btn {
+    padding: 15px 34px;
+    font-size: 17px;
   }
 }
